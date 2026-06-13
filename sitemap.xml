@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Home -->
+  <url>
+    <loc>https://adiebhaarmode.nl/</loc>
+    <lastmod>2026-04-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adiebhaarmode.nl/"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://adiebhaarmode.nl/?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://adiebhaarmode.nl/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar"        href="https://adiebhaarmode.nl/?lang=ar"/>
+  </url>
+
+  <!-- Services -->
+  <url>
+    <loc>https://adiebhaarmode.nl/services.html</loc>
+    <lastmod>2026-04-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adiebhaarmode.nl/services.html"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://adiebhaarmode.nl/services.html?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://adiebhaarmode.nl/services.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar"        href="https://adiebhaarmode.nl/services.html?lang=ar"/>
+  </url>
+
+  <!-- Contact -->
+  <url>
+    <loc>https://adiebhaarmode.nl/contact.html</loc>
+    <lastmod>2026-04-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://adiebhaarmode.nl/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="nl"        href="https://adiebhaarmode.nl/contact.html?lang=nl"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://adiebhaarmode.nl/contact.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar"        href="https://adiebhaarmode.nl/contact.html?lang=ar"/>
+  </url>
+
+</urlset>

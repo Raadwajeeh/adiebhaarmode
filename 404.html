@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="nl">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Pagina niet gevonden | Adieb Haarmode</title>
+<meta content="noindex, follow" name="robots"/>
+<link href="favicon.ico" rel="icon" sizes="any"/>
+<link href="favicon.png" rel="icon" type="image/png"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<style>
+  .error-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+    background: #0a0a0a;
+    color: #fff;
+  }
+  .error-code {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(6rem, 20vw, 12rem);
+    font-weight: 700;
+    color: #c9a955;
+    line-height: 1;
+    margin: 0;
+  }
+  .error-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    font-weight: 600;
+    margin: 1rem 0 0.5rem;
+  }
+  .error-sub {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: rgba(255,255,255,0.6);
+    max-width: 400px;
+    margin: 0 auto 2rem;
+    line-height: 1.6;
+  }
+  .error-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .error-divider {
+    width: 60px;
+    height: 2px;
+    background: #c9a955;
+    margin: 1rem auto;
+  }
+</style>
+</head>
+<body>
+<div class="error-page">
+  <p class="error-code">404</p>
+  <div class="error-divider"></div>
+  <h1 class="error-title" id="err-title">Pagina niet gevonden</h1>
+  <p class="error-sub" id="err-sub">De pagina die u zoekt bestaat niet of is verplaatst. Ga terug naar de homepagina.</p>
+  <div class="error-actions">
+    <a class="btn btn-gold" href="index.html" id="err-home">Terug naar Home</a>
+    <a class="btn btn-outline" href="contact.html" id="err-contact">Contact</a>
+  </div>
+</div>
+<script>
+  const lang = localStorage.getItem('adieb_lang') || 'nl';
+  const t = {
+    nl: { title: 'Pagina niet gevonden', sub: 'De pagina die u zoekt bestaat niet of is verplaatst. Ga terug naar de homepagina.', home: 'Terug naar Home', contact: 'Contact' },
+    en: { title: 'Page not found', sub: 'The page you are looking for does not exist or has been moved. Go back to the homepage.', home: 'Back to Home', contact: 'Contact' },
+    ar: { title: 'الصفحة غير موجودة', sub: 'الصفحة التي تبحث عنها غير موجودة أو تم نقلها. عد إلى الصفحة الرئيسية.', home: 'العودة للرئيسية', contact: 'تواصل معنا' }
+  };
+  const tr = t[lang] || t.nl;
+  document.getElementById('err-title').textContent = tr.title;
+  document.getElementById('err-sub').textContent = tr.sub;
+  document.getElementById('err-home').textContent = tr.home;
+  document.getElementById('err-contact').textContent = tr.contact;
+  if (lang === 'ar') {
+    document.documentElement.dir = 'rtl';
+    document.documentElement.lang = 'ar';
+  }
+</script>
+</body>
+</html>
