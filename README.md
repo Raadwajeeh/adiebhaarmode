@@ -10,7 +10,7 @@ Website for Adieb Haarmode, a hair salon in Assen, the Netherlands.
 
 - Home, services and contact pages, plus a custom 404 page
 - Dutch, English and Arabic, with right-to-left layout for Arabic
-- Responsive layout with separate hero images for phone and desktop
+- Responsive layout, with separate phone images on the services and contact pages
 - SEO: meta descriptions, Open Graph tags, sitemap and robots file
 
 ## Tech stack
