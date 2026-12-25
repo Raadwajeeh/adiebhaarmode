@@ -73,8 +73,8 @@
 - Desktop: من `1181px` فما فوق.
 
 صور التابلت الحالية:
-- الخدمات: `images/hero/orginal service.webp`
-- التواصل: `images/hero/orginal contact.webp`
+- الخدمات: `images/hero/hero-service-tablet.webp`
+- التواصل: `images/hero/hero-contact-tablet.webp`
 
 ملاحظة: الأفضل مستقبلًا إعادة تسمية الصور بدون مسافات، مثل:
 - `original-service.webp`
